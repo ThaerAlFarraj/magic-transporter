@@ -212,8 +212,7 @@ npm install
 - **TypeScript** - Type-safe JavaScript
 - **Express** - Web framework
 - **MongoDB** - Database
-- **Mongoose** - MongoDB ODM
-- **Jest** - Testing framework
+- **Mongoose** - MongoDB 
 
 ## License
 
